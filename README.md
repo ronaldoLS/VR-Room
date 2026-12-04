@@ -2,6 +2,8 @@
 
 An interactive VR room set in a meadow. Explore the room, take an instant photo and open a notebook that plays a narrated poem.
 
+[View room screenshots](https://github.com/ronaldoLS/rs-studio/tree/main/public/images/unity-vr/vr_room) · [Read the notebook interaction](Assets/Scripts/Notebook.cs) · [Review the camera capture changes](https://github.com/ronaldoLS/VR-Room/commit/7a11b91a756b792b241a8538e72e54ca4043cf40)
+
 ## Explore the room
 
 - Aim the controller’s teleport ray at the teleport pads. The room settings include toggles for snap turning and distance grabbing.
