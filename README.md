@@ -26,3 +26,5 @@ I customized the VR Room project from Unity Learn’s Create with VR course in t
 ## Preview
 
 A public walkthrough showing teleportation, the instant camera and the narrated notebook is pending.
+
+[View the room screenshots](https://github.com/ronaldoLS/rs-studio/tree/main/public/images/unity-vr/vr_room).
