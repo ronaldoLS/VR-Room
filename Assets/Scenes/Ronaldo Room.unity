@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: e5a933b18b9d0e5448465fc595e66dcd, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -37,7 +37,7 @@ RenderSettings:
   m_ReflectionBounces: 1
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
-  m_Sun: {fileID: 0}
+  m_Sun: {fileID: 203844588}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -3223,8 +3223,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 1
-  m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
-  m_Intensity: 2.36
+  m_Color: {r: 1, g: 0.9211917, b: 0.72264147, a: 1}
+  m_Intensity: 1.5
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -3286,13 +3286,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 203844586}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.9303328, y: -0.31015277, z: -0.089153215, w: 0.17417808}
-  m_LocalPosition: {x: 0, y: 10.27, z: 0}
+  m_LocalRotation: {x: 0.94930404, y: -0.15673332, z: -0.082786195, w: 0.2596209}
+  m_LocalPosition: {x: 0, y: 1.12, z: 4.864}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1434449104}
-  m_LocalEulerAnglesHint: {x: 164.408, y: 16.522995, z: 39.151993}
+  m_LocalEulerAnglesHint: {x: 152.162, y: 15.651001, z: 22.651993}
 --- !u!114 &203844590
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5460,7 +5460,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3434643013334542547, guid: ba41cc3523f70d94981ec452dc307e61, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 14
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3434643013334542547, guid: ba41cc3523f70d94981ec452dc307e61, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7851,7 +7851,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &473710602
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -9903,16 +9903,31 @@ LightProbeGroup:
   - {x: -0.00000047683716, y: 3.0000007, z: -1.775271}
   - {x: -1.2457442, y: 3.0000007, z: -0.5823173}
   - {x: -1.2457445, y: 3.000001, z: -1.775271}
-  - {x: 2.7706466, y: 3.0000002, z: 1.7465585}
-  - {x: 1.4985466, y: 3.0000012, z: 1.7465589}
-  - {x: -2.6665957, y: 3.0000002, z: 1.7465585}
-  - {x: 0, y: 3.000001, z: 1.7465587}
-  - {x: -1.245744, y: 3.0000012, z: 1.7465587}
+  - {x: 2.770647, y: 2.712161, z: 0.86250335}
+  - {x: 1.4985471, y: 2.712162, z: 0.8625037}
+  - {x: -2.6665952, y: 2.7120876, z: 0.95293456}
+  - {x: 0.00000047683716, y: 2.7120883, z: 0.95293456}
+  - {x: -1.2457435, y: 2.7120886, z: 0.95293456}
   - {x: 2.7706466, y: 3, z: 0.5550325}
   - {x: 1.4985466, y: 3.000001, z: 0.55503285}
   - {x: -2.6665957, y: 3, z: 0.5550325}
   - {x: 0, y: 3.0000007, z: 0.5550326}
   - {x: -1.245744, y: 3.000001, z: 0.5550326}
+  - {x: 2.770646, y: 3.1136436, z: 1.8138707}
+  - {x: 1.4985461, y: 3.1136446, z: 1.813871}
+  - {x: -2.6665962, y: 3.1135702, z: 1.904302}
+  - {x: -0.00000047683716, y: 3.113571, z: 1.9043021}
+  - {x: -1.2457445, y: 3.1135712, z: 1.9043021}
+  - {x: 2.7706463, y: 3.1136436, z: 1.2236943}
+  - {x: 1.4985464, y: 3.1136446, z: 1.2236947}
+  - {x: -2.666596, y: 3.1135702, z: 1.3141257}
+  - {x: -0.00000023841858, y: 3.113571, z: 1.3141258}
+  - {x: -1.2457442, y: 3.1135712, z: 1.3141258}
+  - {x: 2.7706466, y: 2.463265, z: 1.4766432}
+  - {x: 1.4985466, y: 2.463266, z: 1.4766436}
+  - {x: -2.6665957, y: 2.4631915, z: 1.5670745}
+  - {x: 0, y: 2.4631922, z: 1.5670747}
+  - {x: -1.245744, y: 2.4631925, z: 1.5670747}
   m_Dering: 1
 --- !u!1 &627162821
 GameObject:
@@ -16697,7 +16712,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &1127319810
 MeshCollider:
   m_ObjectHideFlags: 0
