@@ -3664,7 +3664,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Clock
   _time: 18000
-  _timeScale: 288
+  _timeScale: 50
   _secunds: 0
   _minutes: 0
   _hours: 0
@@ -18437,7 +18437,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5932572901722402813, guid: f654ef212370c2948b593977bd733164, type: 3}
       propertyPath: ShapeModule.radiusThickness
-      value: 1.0000
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7195250051026983619, guid: f654ef212370c2948b593977bd733164, type: 3}
       propertyPath: m_StaticEditorFlags
